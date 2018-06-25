@@ -6,3 +6,6 @@ N-grams are simply all combinations of adjacent words or letters of length n tha
 ### Example 
 
 ![](https://i.stack.imgur.com/8ARA1.png)
+
+Very specific example : 
+https://lagunita.stanford.edu/c4x/Engineering/CS-224N/asset/slp4.pdf
