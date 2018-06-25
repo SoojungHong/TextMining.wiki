@@ -11,4 +11,5 @@ An N-gram is a sequence of N words:  a 2-gram (or bigram) is a two-word sequence
 ![](https://i.stack.imgur.com/8ARA1.png)
 
 Very specific example (probabilistic model of word sequences) : 
+
 https://lagunita.stanford.edu/c4x/Engineering/CS-224N/asset/slp4.pdf
