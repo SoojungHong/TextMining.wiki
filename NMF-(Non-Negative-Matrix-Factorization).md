@@ -4,6 +4,10 @@ Non-negative Matrix Factorization is a Linear-algeabreic model, that factors hig
 
 Given the original matrix A, we can obtain two matrices W and H, such that A= WH. NMF has an inherent clustering property, such that W and H represent the following information about A:
 
+### A = W x H 
+
 A (Document-word matrix) — input that contains which words appear in which documents.
 
 W (Basis vectors) — the topics (clusters) discovered from the documents.
+
+H (Coefficient matrix) — the membership weights for the topics in each document.
