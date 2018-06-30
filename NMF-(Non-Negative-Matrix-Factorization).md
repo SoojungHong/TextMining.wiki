@@ -7,7 +7,9 @@ Given the original matrix A, we can obtain two matrices W and H, such that A= WH
 ### A = W x H 
 
 A (Document-word matrix) — input that contains which words appear in which documents.
-
 W (Basis vectors) — the topics (clusters) discovered from the documents.
-
 H (Coefficient matrix) — the membership weights for the topics in each document.
+
+We calculate W and H by optimizing over an objective function (like the EM algorithm), updating both W and H iteratively until convergence.
+
+![](https://cdn-images-1.medium.com/max/1600/1*lC4i488Ul-zrckGCE8yQFA@2x.png)
