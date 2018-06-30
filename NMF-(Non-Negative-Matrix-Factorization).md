@@ -13,3 +13,11 @@ H (Coefficient matrix) — the membership weights for the topics in each doc
 We calculate W and H by optimizing over an objective function (like the EM algorithm), updating both W and H iteratively until convergence.
 
 ![](https://cdn-images-1.medium.com/max/1600/1*lC4i488Ul-zrckGCE8yQFA@2x.png)
+
+In this objective function, we measure the error of reconstruction between A and the product of it’s factors W and H, based on euclidean distance.
+
+Using the objective function, the update rules for W and H can be derived, and we get:
+![](https://cdn-images-1.medium.com/max/1200/1*C24bounnM60PF8pd3Pma9Q@2x.png)
+![](https://cdn-images-1.medium.com/max/1200/1*hxUxJfBPd4nW-a06bDtHQg@2x.png)
+
+The updated values are calculated in parallel operations, and using the new W and H, we re-calculate the reconstruction error, repeating this process until convergence.
