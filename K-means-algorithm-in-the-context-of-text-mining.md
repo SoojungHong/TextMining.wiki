@@ -21,4 +21,4 @@ The key selling point of k-means is its simplicity. Its simplicity means it’s 
 k-means can be used to **pre-cluster** a massive dataset followed by a more expensive cluster analysis on the sub-clusters. k-means can also be used to rapidly “play” with k  and explore whether there are overlooked patterns or relationships in the dataset.
 
 ### Weakness of K-means algorithm 
-very weak with outlier 
+Two key weaknesses of k-means are its sensitivity to outliers, and its sensitivity to the initial choice of centroids. One final thing to keep in mind is k-means is designed to operate on continuous data.
