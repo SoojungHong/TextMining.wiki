@@ -13,3 +13,12 @@ k-means then finds the center for each of the k clusters based on its cluster me
 This center becomes the new centroid for the cluster. Since the centroid is in a different place now, patients might now be closer to other centroids. In other words, they may change cluster membership.
 
 Steps 2-6 are repeated until the centroids no longer change, and the cluster memberships stabilize. This is called convergence.
+
+### Why K-means algorithm
+
+The key selling point of k-means is its simplicity. Its simplicity means it’s generally faster and more efficient than other algorithms, especially over large datasets.
+
+k-means can be used to **pre-cluster** a massive dataset followed by a more expensive cluster analysis on the sub-clusters. k-means can also be used to rapidly “play” with k  and explore whether there are overlooked patterns or relationships in the dataset.
+
+### Weakness of K-means algorithm 
+very weak with outlier 
