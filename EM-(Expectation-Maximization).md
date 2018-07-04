@@ -5,6 +5,18 @@ In statistics, the EM algorithm iterates and optimizes the likelihood of seeing 
 ### Why similar with clustering
 By optimizing the likelihood, EM generates a model that assigns class labels to data points — sounds like clustering to me!
 
+Actually EM algorithm is one of known clustering algorithm. 
+
+### Well known Clustering algorithms
+
+k-Means
+
+Hierarchical Cluster Analysis (HCA)
+
+Expectation Maximization
+
+
+
 ### EM algorithm steps 
 
 EM begins by making a guess at the model parameters.
