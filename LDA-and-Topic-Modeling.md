@@ -23,6 +23,9 @@ LDA generative process for each document w in a corpus D:
 
 http://blog.echen.me/2011/08/22/introduction-to-latent-dirichlet-allocation/
 
+### Graphical Model corresponding to LDA 
+![](http://wiki.ubc.ca/images/thumb/e/ee/LDA_Graphical_Model.jpg/700px-LDA_Graphical_Model.jpg)
+
 LDA Model
 
 In more detail, LDA represents documents as mixtures of topics that spit out words with certain probabilities. It assumes that documents are produced in the following fashion: 
