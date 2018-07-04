@@ -1,3 +1,5 @@
+![](http://wiki.ubc.ca/images/thumb/1/15/Illustrating_LDA.jpg/700px-Illustrating_LDA.jpg)
+
 LDA is a generative probabilistic model of a corpus. 
 The basic idea is that documents are represented as random mixtures over latent topics
 Each topic is characterized by a distribution over words.
@@ -14,6 +16,8 @@ LDA generative process for each document w in a corpus D:
 
            (b) Choose a word wn from p(wn |zn,β), a multinomial probability conditioned on the topic zn.
 
+
+![](http://nlpx.net/wp/wp-content/uploads/2016/01/LDA_image2.jpg)
 
 ### One of good explanation of LDA 
 
