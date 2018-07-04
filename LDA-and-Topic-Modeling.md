@@ -27,7 +27,9 @@ A topic is a distribution over a fixed vocabulary – these topics are assumed t
 To generate a document:
 1. Randomly choose a distribution over topics
 2. For each word in the document
+
 2a. randomly choose a topic from the distribution over topics
+
 2b. randomly choose a word from the corresponding topic (distribution over the vocabulary)
 - Note that we need a distribution over a distribution (for step 1)
 - Note that words are generated independently of other words (unigram bag-of-words model)
