@@ -12,3 +12,5 @@ One of the most common types of unstructured data is text. Unstructured text is 
 
 Other types of unstructured data include images, audio and video files. Machine data is another category, one that's growing quickly in many organizations. For example, log files from websites, servers, networks and applications -- particularly mobile ones -- yield a trove of activity and performance data. 
 
+![](https://cdn.ttgtmedia.com/rms/onlineImages/business_analytics-unstructured_data_desktop.png)
+
