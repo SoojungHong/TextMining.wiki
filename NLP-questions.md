@@ -16,7 +16,7 @@ Syntactic Parsing or Dependency Parsing is the task of recognizing a sentence an
 
 Now the task of Syntactic parsing is quite complex due to the fact that a given sentence can have multiple parse trees which we call as ambiguities. Consider a sentence “Book that flight.” which can form multiple parse trees based on its ambiguous part of speech tags unless these ambiguities are resolved. 
 
-### Character N-gram or Word N-gram
+### 3. Character N-gram or Word N-gram
 
 **First of all, what is N-gram**
 
@@ -34,8 +34,18 @@ The bag of character n-grams representation is language-independent and does not
 
 An important characteristic of the character-level n-grams is that they avoid (at least to a great extent) the problem of sparse data that arises when using word-level n-grams. That is, there is much less character combinations than word combinations, therefore, less n-grams  will  have  zero  frequency.  
 
-### POS tagging (Part of Speech tagging)
+### 4. POS tagging (Part of Speech tagging)
+
+![](https://www.safaribooksonline.com/library/view/natural-language-annotation/9781449332693/figs/web/nlml_0106.png)
 
 A part-of-speech (PoS) tagger is a software tool that labels words as one of several categories to identify the word's function in a given language. In the English language, words fall into one of eight or nine parts of speech. Part-of-speech categories include noun, verb, article, adjective, preposition, pronoun, adverb, conjunction and interjection.
 
 PoS taggers use algorithms to label terms in text bodies. These taggers make more complex categories than those defined as basic PoS, with tags such as “noun-plural” or even more complex labels. PoS taggers categorize terms in PoS types by their relational position in a phrase, relationship with nearby terms and by the word’s definition. PoS taggers fall into those that use stochastic methods, those based on probability and those which are rule-based.
+
+**How to build POS tagger?**
+using supervised learning using already labeled tagset. RNN or HMM can be useful.
+
+**What is better algorithm for POS tagger? Hidden Markov Model or SVM?** 
+The HMM-based TnT tagger obtains lower accuracy than the SVM-based SVMTool tagger. See results at POS Tagging (State of the art). The  POS  tagging  approaches  like  rule  based  and hidden  Markov  Model(HMM) cannot handle  many features. 
+SVM  based  tagger  was  proposed  which is  efficient,  portable,  scalable  and trainable.  Support  vector 
+machine  (SVM)  are  recently  developed  supervised  learning method   having   good  performance and generalization. 
