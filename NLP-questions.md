@@ -49,3 +49,5 @@ using supervised learning using already labeled tagset. RNN or HMM can be useful
 The HMM-based TnT tagger obtains lower accuracy than the SVM-based SVMTool tagger. See results at POS Tagging (State of the art). The  POS  tagging  approaches  like  rule  based  and hidden  Markov  Model(HMM) cannot handle  many features. 
 SVM  based  tagger  was  proposed  which is  efficient,  portable,  scalable  and trainable.  Support  vector 
 machine  (SVM)  are  recently  developed  supervised  learning method   having   good  performance and generalization. 
+
+http://blog.echen.me/2012/01/03/introduction-to-conditional-random-fields/
