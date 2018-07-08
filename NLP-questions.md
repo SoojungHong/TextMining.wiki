@@ -19,14 +19,17 @@ Now the task of Syntactic parsing is quite complex due to the fact that a given 
 ### Character N-gram or Word N-gram
 
 **First of all, what is N-gram**
+
 In the fields of computational linguistics and probability, an n-gram is a contiguous sequence of n items from a given sample of text or speech. The items can be phonemes, syllables, letters, words or base pairs according to the application. 
 
 **word based N-grams**
+
 The  word-based text representations require language-dependent tools, such as a tokenizer (to split 
 the message into tokens) and usually a lemmatizer plus a list of stop words (to reduce the 
 dimensionality of the problem). On the other hand, word n-grams, i.e., contiguous sequences of n words, have  also  been  examined. Such  approaches  attempt  to  take  advantage  of  contextual phrasal  information  (e.g.,  ‘buy  now’),  that  distinguish  spam  from  legitimate  messages. However, word n-grams considerably increase the dimensionality of the problem and the results so far are not encouraging. 
 
 **Advantage to use character based N-gram**
+
 The bag of character n-grams representation is language-independent and does not require any text pre-processing (tokenizer, lemmatizer, or other ‘deep’ NLP tools). It has already been used in several tasks including language  identification, authorship attribution, and topic-based text categorization with remarkable results in comparison to word-based representations.  
 
 An important characteristic of the character-level n-grams is that they avoid (at least to a great extent) the problem of sparse data that arises when using word-level n-grams. That is, there is much less character combinations than word combinations, therefore, less n-grams  will  have  zero  frequency.  
