@@ -28,3 +28,5 @@ dimensionality of the problem). On the other hand, word n-grams, i.e., contiguou
 
 **Advantage to use character based N-gram**
 The bag of character n-grams representation is language-independent and does not require any text pre-processing (tokenizer, lemmatizer, or other ‘deep’ NLP tools). It has already been used in several tasks including language  identification, authorship attribution, and topic-based text categorization with remarkable results in comparison to word-based representations.  
+
+An important characteristic of the character-level n-grams is that they avoid (at least to a great extent) the problem of sparse data that arises when using word-level n-grams. That is, there is much less character combinations than word combinations, therefore, less n-grams  will  have  zero  frequency.  
