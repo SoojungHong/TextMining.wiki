@@ -20,3 +20,13 @@ And producing an annotated block of text that highlights the names of entities:
 * OpenNLP includes rule-based and statistical named-entity recognition
 * Stanford University also has the Stanford Named Entity Recognizer 
 
+
+### Problem definition 
+
+Full named-entity recognition is often broken down, conceptually and possibly also in implementations,[6] as two distinct problems: detection of names, and classification of the names by the type of entity they refer to (e.g. person, organization, location and other[7]). The first phase is typically simplified to a segmentation problem: names are defined to be contiguous spans of tokens, with no nesting, so that "Bank of America" is a single name, disregarding the fact that inside this name, the substring "America" is itself a name. This segmentation problem is formally similar to chunking. The second phase requires choosing an ontology by which to organize categories of things.
+
+### Approach to solve
+
+NER systems have been created that use **linguistic grammar-based techniques** as well as **statistical models such as machine learning**. Hand-crafted grammar-based systems typically obtain better precision, but at the cost of lower recall and months of work by experienced computational linguists. Statistical NER systems typically require a large amount of manually annotated training data. Semisupervised approaches have been suggested to avoid part of the annotation effort.
+
+Many different classifier types have been used to perform machine-learned NER, with **conditional random fields** being a typical choice.
