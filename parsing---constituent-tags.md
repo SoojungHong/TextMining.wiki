@@ -1,0 +1,1 @@
+http://www.surdeanu.info/mihai/teaching/ista555-fall13/readings/PennTreebankConstituents.html
